@@ -1,0 +1,7 @@
+first_install_bulk_sync (v1) | complex | Download all historical records from Firebase to local IndexedDB once, with batch progress and resume capability. | firebase/bulk_sync/spec.txt
+incremental_sync_indexeddb (v1) | complex | Fetch only new records since last sync, atomically store them locally, and update sync timestamp. | indexeddb/incremental_sync/spec.txt
+menu_cache_offline_fallback (v1) | medium | Display cached menu instantly when offline; update from network when online. | indexeddb/menu_cache/spec.txt
+offline_write_queue (v1) | complex | Save orders locally when offline and automatically sync to Firebase when connection returns. | indexeddb/offline_write_queue/spec.txt
+realtime_firestore_sync (v1) | medium | Live updates for today's orders using Firestore onSnapshot; UI refreshes automatically. | firebase/realtime_sync/spec.txt
+sequential_order_number (v1) | medium | Generate sequential order numbers across sessions, including offline queued orders. | react/sequential_order_number/spec.txt
+year_alltime_local_only (v1) | medium | Show year or all-time summaries from local IndexedDB only; no Firebase reads. | indexeddb/year_alltime_local/spec.txt
